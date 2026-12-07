@@ -1,1 +1,185 @@
-{"activities":{"ago2d":"2 days ago","ago2h":"2 hours ago","ago3d":"3 days ago","ago5h":"5 hours ago","commentedOn":"commented on","entries":"entries","filterAll":"All","filterComments":"Comments","filterUpdates":"Updates","subtitle":"23 updates from your team, newest first.","targetBank":"Mobile Banking App","targetBrand":"Brand Refresh","targetDesign":"Design System","targetOnboarding":"Onboarding Flow","targetRelease":"Release 2.4","targetRoadmap":"Q4 Roadmap","targetSprint":"Sprint 18","title":"Activities","updated":"updated","yesterday":"Yesterday"},"app":{"demo":"Demo data","name":"Torvo","tagline":"Glass sidebar, working app"},"calendar":{"eventsFor":"Events on","month":"November 2026","noEvents":"No events on this day.","subtitle":"Pick a day to see what's scheduled.","title":"Calendar"},"dashboard":{"feedTitle":"Recent activity","statDue":"Tasks due today","statDueNote":"3 high priority","statHours":"Hours logged","statHoursNote":"This week","statOnline":"Team online","statOnlineNote":"Across 3 time zones","statProjects":"Active projects","statProjectsNote":"2 launching soon","subtitle":"Here's what's happening across your workspace today.","title":"Dashboard","viewAll":"View all activity"},"events":{"ev1":"Design review — Mobile Banking App","ev2":"Sprint 18 planning","ev3":"Brand Refresh kickoff","ev4":"Release 2.4 ship day","ev5":"Team retro","ev6":"Client demo — onboarding flow"},"header":{"greeting":"Good afternoon, Ava","searchPlaceholder":"Search tasks, people, projects…","subtitle":"Everything in one glass shell"},"nav":{"activities":"Activities","calendar":"Calendar","collapse":"Collapse sidebar","dashboard":"Dashboard","expand":"Expand sidebar","projects":"Projects","projectsSection":"Projects","tasks":"Tasks","teams":"Teams"},"projects":{"descBank":"Full redesign of the banking app with biometric sign-in.","descBrand":"A new visual identity: logo, colors and type.","descDesign":"One shared set of components and icons everywhere.","descSite":"A new marketing site with a landing page per plan.","dueBank":"Due Dec 12, 2026","dueBrand":"Due Nov 28, 2026","dueDesign":"Due Jan 15, 2027","dueSite":"Due Dec 20, 2026","nameBank":"Mobile Banking App","nameBrand":"Brand Refresh","nameDesign":"Design System","nameSite":"Marketing Site","progress":"Progress","statusActive":"Active","statusPlanning":"Planning","statusReview":"In review","subtitle":"Four projects, one place to track them.","tasksDone":"tasks done","title":"Projects"},"tasks":{"addButton":"Add task","addPlaceholder":"Add a task, e.g. Review onboarding flow","clearDone":"Clear completed","d1":"Review the onboarding flow for the banking app","d2":"Prepare slides for the Brand Refresh pitch","d3":"Reply to design feedback from the team","d4":"Update the Sprint 18 board","d5":"Book the Release 2.4 review call","d6":"Write up notes from the client call","done":"done","empty":"No tasks match. Try a different search.","remaining":"tasks left","subtitle":"Check things off — your list is saved on this device.","title":"Tasks"},"teams":{"members":"members","offline":"Offline","online":"Online","roleDesigner":"Product Designer","roleDeveloper":"Frontend Developer","roleEngineer":"Backend Engineer","roleManager":"Project Manager","roleMarketing":"Growth Marketer","roleResearcher":"UX Researcher","subtitle":"Who's on the team and who's around right now.","title":"Teams"},"user":{"name":"Ava Chen","role":"Product Designer"},"weekdays":{"fri":"Fri","mon":"Mon","sat":"Sat","sun":"Sun","thu":"Thu","tue":"Tue","wed":"Wed"}}
+{
+  "nav": {
+    "links": [
+      "Components",
+      "Docs",
+      "Pricing"
+    ],
+    "cta": "Get the library",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "kicker": "A UI component library",
+    "title": "A sidebar that behaves like glass, not like a drawer.",
+    "line": "Torvo is a set of 42 React components for app chrome: a frosted sidebar that stays legible over any content, a command palette, tabs and panels. Keyboard-first, accessible, and 8 kB gzipped.",
+    "cta": "Browse components",
+    "secondary": "Read the docs",
+    "scroll": "Down",
+    "photoAlt": "A dark app interface with a frosted sidebar"
+  },
+  "lede": {
+    "title": "Built because every frosted sidebar we tried failed on contrast.",
+    "body": "A translucent panel is easy to make pretty and hard to keep readable. Torvo ships a sidebar that measures the backdrop and adjusts its own blur and tint so text stays above 4.5:1, in light and dark themes, over images or video.",
+    "meta": [
+      {
+        "label": "Components",
+        "value": "42"
+      },
+      {
+        "label": "Bundle",
+        "value": "8 kB"
+      },
+      {
+        "label": "Theme",
+        "value": "Light and dark"
+      },
+      {
+        "label": "License",
+        "value": "MIT"
+      }
+    ]
+  },
+  "rows": {
+    "eyebrow": "The library",
+    "title": "What is in it",
+    "items": [
+      {
+        "n": "01",
+        "title": "The glass sidebar",
+        "body": "Collapsible, keyboard navigable, with a contrast guard that measures the backdrop and adjusts blur and tint as content scrolls underneath.",
+        "photoAlt": "A translucent sidebar over a dark page"
+      },
+      {
+        "n": "02",
+        "title": "Command palette",
+        "body": "Fuzzy search over your own actions, with groups, recent items and full keyboard control. No dependency on a modal library.",
+        "photoAlt": "A command palette overlay on a dark screen"
+      },
+      {
+        "n": "03",
+        "title": "Tabs, panels, split views",
+        "body": "The boring parts of app chrome, built so focus order and ARIA roles are right the first time.",
+        "photoAlt": "Tabs and panels in a dark interface"
+      },
+      {
+        "n": "04",
+        "title": "Themes from tokens",
+        "body": "One token file drives light, dark and high-contrast. Change six values and the whole set follows.",
+        "photoAlt": "A colour token panel on a screen"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "42",
+        "label": "Components"
+      },
+      {
+        "value": "8 kB",
+        "label": "Gzipped, all of it"
+      },
+      {
+        "value": "4.5:1",
+        "label": "Contrast, enforced"
+      },
+      {
+        "value": "MIT",
+        "label": "Licence"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "In the wild",
+    "title": "Four apps built on Torvo",
+    "items": [
+      {
+        "caption": "Analytics console"
+      },
+      {
+        "caption": "Support inbox"
+      },
+      {
+        "caption": "Editor"
+      },
+      {
+        "caption": "Admin panel"
+      }
+    ]
+  },
+  "quote": {
+    "text": "We had three months of contrast bugs in our own sidebar. Torvo replaced it in an afternoon and the audit passed first time.",
+    "attribution": "Mina Adham",
+    "role": "Frontend lead, SaaS product"
+  },
+  "cta": {
+    "eyebrow": "Get it",
+    "title": "Free, MIT, and no account",
+    "body": "Install from npm or copy the components into your repo. Paid support exists if you want a named person to answer within a day.",
+    "bullets": [
+      "MIT licence",
+      "React 18 and 19",
+      "TypeScript types included"
+    ],
+    "note": "No telemetry in the package. None."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "What you are building",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "An analytics console",
+    "submit": "Get the library",
+    "success": "Sent. The install command and docs link are in the email.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Torvo is a 42-component React library for app chrome: a frosted sidebar with a contrast guard, a command palette, and panels that are accessible by default.",
+    "columns": [
+      {
+        "title": "Library",
+        "links": [
+          "Components",
+          "Themes",
+          "Changelog",
+          "Licence"
+        ]
+      },
+      {
+        "title": "Docs",
+        "links": [
+          "Getting started",
+          "Sidebar",
+          "Palette",
+          "Tokens"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "About",
+          "Support",
+          "GitHub",
+          "Contact"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Torvo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "TORVO — A sidebar that behaves like glass, not like a drawer.",
+    "description": ""
+  }
+}
